@@ -1,7 +1,12 @@
 <div align="center"> 
 
-# Olá, eu sou Geraldo!
- Atualmente curso **Bacharelado em Engenharia de Computação** e aprimoro minhas habilidades em **back-end e front-end e cloud / DevOps**.
+# Olá, eu sou Geraldo! 👋
+
+### Desenvolvedor Full-Stack com foco em .NET | Transformando ideias em soluções reais
+
+### 🌐 Portfolio: https://www.geraldopereira.com.br
+
+Atualmente curso **Bacharelado em Engenharia da Computação** e aprimoro minhas habilidades em **back-end, front-end e cloud / DevOps**.
 
 
 ### Redes Sociais
